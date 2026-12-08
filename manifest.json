@@ -1,0 +1,9 @@
+{
+  "name": "GBLIVRE",
+  "short_name": "GBLIVRE",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#081421",
+  "theme_color": "#081421"
+}
